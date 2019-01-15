@@ -6,3 +6,4 @@
 1. Lobby
 1. DirectMessage
 1. Rooms
+See more detail in [[Firebase]]
